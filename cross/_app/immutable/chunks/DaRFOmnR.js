@@ -1,0 +1,1 @@
+import{K as e,L as l,M as t,N as u,i as a}from"./BIfx-xws.js";function c(n){t===null&&e(),u&&t.l!==null?i(t).m.push(n):l(()=>{const o=a(n);if(typeof o=="function")return o})}function f(n){t===null&&e(),c(()=>()=>a(n))}function i(n){var o=n.l;return o.u??={a:[],b:[],m:[]}}export{f as a,c as o};
