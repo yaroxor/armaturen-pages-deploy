@@ -1,0 +1,1 @@
+import{S as t,j as l,e as o,T as u,k as a}from"./C1yypOUK.js";function c(n){o===null&&t(),u&&o.l!==null?s(o).m.push(n):l(()=>{const e=a(n);if(typeof e=="function")return e})}function i(n){o===null&&t(),c(()=>()=>a(n))}function s(n){var e=n.l;return e.u??={a:[],b:[],m:[]}}export{i as a,c as o};
